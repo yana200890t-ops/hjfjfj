@@ -1,0 +1,16 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="bankmod"
+version="3.0.0"
+displayName="Банк и коллекторы"
+description="Кредиты, вклады и коллекторы"
+
+[[dependencies.bankmod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"
